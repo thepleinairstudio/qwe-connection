@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "date": "12.12.2026",
+  "file": "moonloader/QWE Connection.lua",
+  "core": "moonloader/qwe_connection_core.dat",
+  "changes": [
+    [
+      "1.0.0",
+      "Первый выпуск: автоспавн, вход на Vice City, автопереподключение, автоответ на диалоги, аккаунты и горячие клавиши."
+    ]
+  ],
+  "size": 207647,
+  "loader": 5
+}
